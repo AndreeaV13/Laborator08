@@ -90,6 +90,29 @@
         android:layout_gravity="center"
         android:text="@string/display_result"/>
 
+    <!-- Ex 4: istoricul -->
+    <Button
+        android:id="@+id/history_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="Show history (Logcat)" />
+
+    <!-- Ex 3: citatul -->
+    <Button
+        android:id="@+id/quote_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="Get motivational quote" />
+
+    <TextView
+        android:id="@+id/quote_text_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:textStyle="italic" />
+
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="wrap_content">
